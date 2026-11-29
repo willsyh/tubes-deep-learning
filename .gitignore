@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .pytest_cache/
+.claude
 # cache RAM & hasil uji cepat (dibuat ulang otomatis)
 data/cache_*.npy
 _quick/
@@ -11,3 +12,5 @@ models/*.pt
 app/*.db
 # berkas sementara Word
 laporan/~$*
+# laporan tidak diikutkan ke GitHub (hanya kode + dataset untuk dicoba ulang)
+laporan/
