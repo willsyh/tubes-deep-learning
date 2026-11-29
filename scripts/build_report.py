@@ -761,7 +761,7 @@ para("Dataset: Garbage Classification (Kaggle, ODbL v1.0) beserta split yang dig
      "notebook, model, dan prototipe: https://github.com/<akun>/smart-bank-sampah (tag v1.0). Video demo sistem: "
      "<tautan video>.", indent=False)
 h1("PERNYATAAN PENGGUNAAN AI GENERATIF")
-para("Penulis menggunakan asisten AI (Claude, Anthropic) untuk membantu penulisan kode, penyusunan draf naskah, dan "
+para("Penulis menggunakan asisten AI generatif untuk membantu penulisan kode, penyusunan draf naskah, dan "
      "penyuntingan bahasa. Seluruh eksperimen dijalankan dan diverifikasi oleh penulis, dan penulis bertanggung jawab "
      "penuh atas isi artikel.", indent=False)
 h1("KONFLIK KEPENTINGAN")
