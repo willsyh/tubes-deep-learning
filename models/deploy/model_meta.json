@@ -1,0 +1,20 @@
+{
+  "arch": "efficientnet_b0",
+  "seed": 42,
+  "classes": [
+    "battery",
+    "biological",
+    "brown-glass",
+    "cardboard",
+    "green-glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash",
+    "white-glass"
+  ],
+  "test_acc": 0.9553648068669528,
+  "test_f1": 0.955601932741331,
+  "low_confidence_threshold": 0.55,
+  "exported": "2026-11-21"
+}

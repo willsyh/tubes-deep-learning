@@ -1,0 +1,9 @@
+aktual,prediksi,jumlah
+paper,cardboard,5
+plastic,white-glass,4
+white-glass,metal,4
+cardboard,paper,3
+metal,paper,3
+paper,metal,3
+plastic,paper,3
+white-glass,plastic,3

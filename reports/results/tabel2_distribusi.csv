@@ -1,0 +1,12 @@
+label,train,val,test,total
+battery,675,135,135,945
+biological,704,140,141,985
+brown-glass,438,84,85,607
+cardboard,636,127,128,891
+green-glass,445,84,85,614
+metal,549,110,110,769
+paper,750,150,150,1050
+plastic,618,123,124,865
+trash,481,119,97,697
+white-glass,552,110,110,772
+Total,5848,1182,1165,8195

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# cache RAM & hasil uji cepat (dibuat ulang otomatis)
+data/cache_*.npy
+_quick/
+# checkpoint per-run (besar); model deploy tetap disertakan
+models/*.pt
+# basis data transaksi lokal
+app/*.db
+# berkas sementara Word
+laporan/~$*

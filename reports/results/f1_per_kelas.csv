@@ -1,0 +1,11 @@
+,F1 baseline,F1 usulan
+battery,0.9103,0.9854
+biological,0.936,0.9822
+brown-glass,0.7733,0.9762
+cardboard,0.8659,0.9572
+green-glass,0.8706,0.96
+metal,0.6667,0.9182
+paper,0.8205,0.94
+plastic,0.6482,0.9256
+trash,0.7753,0.9846
+white-glass,0.6697,0.9266

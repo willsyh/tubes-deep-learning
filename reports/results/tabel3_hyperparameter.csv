@@ -1,0 +1,12 @@
+,baseline,proposed,abl_no_augmentation,abl_no_finetuning,abl_mobilenetv3
+model,baseline_cnn,efficientnet_b0,efficientnet_b0,efficientnet_b0,mobilenet_v3_large
+augment,True,True,False,True,True
+epochs,30,15,15,15,15
+batch_size,32,32,32,32,32
+lr,0.001,0.001,0.001,0.001,0.001
+lr_backbone,0.0001,0.0001,0.0001,0.0001,0.0001
+weight_decay,0.0001,0.0001,0.0001,0.0001,0.0001
+label_smoothing,0.1,0.1,0.1,0.1,0.1
+warmup_epochs,0,2,2,0,2
+freeze_backbone,False,False,False,True,False
+patience,6,4,4,4,4

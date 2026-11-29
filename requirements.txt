@@ -1,0 +1,24 @@
+# Instal PyTorch sesuai perangkat terlebih dahulu (https://pytorch.org/get-started/locally/), mis.:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+torch>=2.2
+torchvision>=0.17
+numpy
+pandas
+scikit-learn
+scipy
+pillow
+matplotlib
+seaborn
+# notebook
+jupyter
+nbformat
+nbclient
+# prototipe
+fastapi
+uvicorn[standard]
+python-multipart
+streamlit
+requests
+# pengujian
+pytest
+httpx

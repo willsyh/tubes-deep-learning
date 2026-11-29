@@ -1,0 +1,13 @@
+{
+  "_catatan": "Harga acuan ILUSTRATIF (Rp/kg) untuk prototipe. Sesuaikan dengan daftar harga bank sampah/pengepul setempat.",
+  "battery":     {"harga_per_kg": 0,    "kategori": "Limbah B3",  "penanganan": "Pisahkan! Masukkan ke wadah khusus limbah B3, jangan dicampur sampah lain."},
+  "biological":  {"harga_per_kg": 0,    "kategori": "Organik",    "penanganan": "Tidak dibeli; arahkan ke komposter / budidaya maggot."},
+  "brown-glass": {"harga_per_kg": 300,  "kategori": "Kaca",       "penanganan": "Kumpulkan terpisah per warna kaca."},
+  "cardboard":   {"harga_per_kg": 2000, "kategori": "Kertas",     "penanganan": "Lipat rata, jaga tetap kering."},
+  "green-glass": {"harga_per_kg": 300,  "kategori": "Kaca",       "penanganan": "Kumpulkan terpisah per warna kaca."},
+  "metal":       {"harga_per_kg": 5000, "kategori": "Logam",      "penanganan": "Pisahkan aluminium dan besi bila memungkinkan."},
+  "paper":       {"harga_per_kg": 1500, "kategori": "Kertas",     "penanganan": "Jaga tetap kering, pisahkan dari kardus."},
+  "plastic":     {"harga_per_kg": 3000, "kategori": "Plastik",    "penanganan": "Kosongkan & bilas; pisahkan botol PET dari plastik lain."},
+  "trash":       {"harga_per_kg": 0,    "kategori": "Residu",     "penanganan": "Tidak bernilai jual; buang ke TPS."},
+  "white-glass": {"harga_per_kg": 500,  "kategori": "Kaca",       "penanganan": "Kumpulkan terpisah per warna kaca."}
+}
